@@ -1,0 +1,86 @@
+/* 1. Reset e Configuração de Fonte */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Essencial para o cálculo de largura na engenharia web */
+}
+
+body {
+    background-color: #0d0d0d; /* Fundo escuro tecnológico */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #ffffff;
+    
+    /* Centralizando o conteúdo na tela */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* 2. O Card Principal */
+.card {
+    background-color: #1a1a1a;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.7);
+    text-align: center; /* Centraliza o texto */
+    max-width: 400px;
+    border: 1px solid #333;
+}
+
+/* 3. Estilização da Imagem */
+.foto-cr7 {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%; /* Deixa redonda */
+    border: 3px solid #e74c3c;
+    margin: 20px 0;
+    object-fit: cover;
+}
+
+/* 4. Lista e Textos */
+h1 {
+    color: #e74c3c;
+    text-transform: uppercase;
+}
+
+.subtitulo {
+    font-style: italic;
+    color: #888;
+    margin-bottom: 20px;
+}
+
+ul {
+    text-align: left;
+    list-style-position: inside;
+    margin: 20px 0;
+    color: #ccc;
+}
+
+.link-externo {
+    color: #3498db;
+    text-decoration: none;
+    font-size: 0.9em;
+}
+
+/* 5. DESAFIO: Botão com Hover */
+.btn-sii {
+    margin-top: 25px;
+    background-color: #e74c3c;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 50px;
+    font-weight: bold;
+    cursor: pointer;
+    
+    /* Transição suave para o hover */
+    transition: all 0.3s ease;
+}
+
+.btn-sii:hover {
+    background-color: #ffffff;
+    color: #e74c3c;
+    transform: scale(1.1); /* Aumenta um pouco de tamanho */
+    box-shadow: 0 0 20px #e74c3c;
+}
